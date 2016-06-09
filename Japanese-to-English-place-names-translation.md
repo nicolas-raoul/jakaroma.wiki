@@ -1,8 +1,7 @@
 ```
-Not included because ambiguous: 橋　寺　線　川　店
-
 PREFIXES
 旧 Former
+国立 National
 市立 Municipal
 区立 Ward
 ヒルトン Hilton
@@ -17,7 +16,7 @@ SUFFIXES (please uppercase first letter if it is the whole name)
 中学校 Middle School
 高校 High School
 専門学校 Vocational School
-ケアセンタ care center
+ケアセンタ Care Center
 センター Center
 ランプ入口 entrance ramp
 ランプ出口 exit ramp
@@ -74,17 +73,9 @@ SUFFIXES (please uppercase first letter if it is the whole name)
 ハイツ Heights
 博物館 Museum
 空港 Airport
-
-SPECIAL
-123号　→　No. 123
-ターミナル123　→　Terminal 123
-123号棟　→　Building 123
-
-国立 National
-
 ガーデン Garden
 支援センター support center
-TODO Family Mart
+ファミリーマート Family Mart
 警察所 Police
 大学院大学 Graduate School
 大学院 Graduate School
@@ -103,5 +94,10 @@ ANYWHERE
 ヒルズ Hills
 警察署: police station
 
+SPECIAL
+123号　→　No. 123
+ターミナル123　→　Terminal 123
+123号棟　→　Building 123
 
+Not included because too many false positives: 橋　寺　線　川　店
 ```
